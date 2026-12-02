@@ -5,13 +5,12 @@ export const JEDA_CONFIG = {
   version: "v1.0.0",
   releaseDate: "Oktober 2026",
   apkSize: "53.9 MB",
-  apkSha256: "eb163fdf5c386df476dc0e1645965a138eb9ff1b9d23349aa1ff41714cc096ff",
-  buildCommit: "498a6a6",
+  apkSha256: "2028353cc782cd189d2ad4c6d3f935dc7969fdc3a53e372484d42345fddc331b",
+  buildCommit: "28c70b4",
   minAndroid: "Android 8.0 (Oreo) atau lebih baru",
   
-  // URL Download APK:
-  // Mengarah langsung ke file APK rilis di folder public/
-  downloadUrl: "/jeda.apk",
+  // URL Download APK melalui GitHub Releases (APK tidak lagi di-commit ke git)
+  downloadUrl: "https://github.com/almer2304/Jeda-/releases/latest/download/jeda.apk",
   fallbackDownloadUrl: "#panduan",
   
   githubRepoUrl: "https://github.com/almer2304/Jeda-",

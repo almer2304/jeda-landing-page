@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Release binaries are distributed via GitHub Releases, never committed to git
+*.apk
