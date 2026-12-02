@@ -147,7 +147,10 @@ export default function ApkGuide() {
             <ArrowRight className="w-4 h-4 text-[#87A878]" />
           </a>
           <p className="text-xs text-[#7B8275] mt-3">
-            Kompatibel dengan Android 8.0 Oreo ke atas • Versi rilis terbaru {APP_CONFIG.version}
+            Kompatibel dengan Android 8.0 Oreo ke atas • Versi rilis terbaru {APP_CONFIG.version} (commit {APP_CONFIG.buildCommit})
+          </p>
+          <p className="text-[11px] font-mono text-[#7B8275] mt-1.5 break-all max-w-xl mx-auto">
+            SHA-256: {APP_CONFIG.apkSha256}
           </p>
         </div>
 
