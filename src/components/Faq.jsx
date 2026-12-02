@@ -8,7 +8,7 @@ const faqs = [
   },
   {
     q: 'Bagaimana langkah terperinci mengunci aplikasi di Jeda untuk pengguna baru?',
-    a: 'Setelah semua 5 izin onboarding aktif, mengunci aplikasi sangat mudah:\n1. Di Beranda Jeda, ketuk tombol \"+ Tambah Kunci\" atau \"Tambah Kuota\".\n2. Pilih aplikasi candu yang ingin Anda batasi (misal: Instagram, TikTok, YouTube, atau game).\n3. Tentukan mode yang Anda inginkan:\n   • Kunci Langsung (1–24 Jam): Untuk detoks instan dan fokus belajar/bekerja.\n   • Kunci Terjadwal: Mengunci otomatis pada jam kerja atau jam tidur malam secara berulang.\n   • Batas Kuota Harian: Menetapkan batas menit per hari (misal 30 menit). Begitu kuota habis, aplikasi akan langsung terkunci rapat.'
+    a: 'Setelah 3 izin inti Level 1 (Akses Penggunaan, Overlay, Notifikasi) aktif, mengunci aplikasi sangat mudah:\n1. Di Beranda Jeda, ketuk tombol "+ Tambah Kunci" atau "Tambah Kuota".\n2. Pilih aplikasi candu yang ingin Anda batasi (misal: Instagram, TikTok, YouTube, atau game).\n3. Tentukan mode yang Anda inginkan:\n   • Kunci Langsung (1–24 Jam): Untuk detoks instan dan fokus belajar/bekerja.\n   • Kunci Terjadwal: Mengunci otomatis pada jam kerja atau jam tidur malam secara berulang.\n   • Batas Kuota Harian: Menetapkan batas menit per hari (misal 30 menit). Begitu kuota habis, aplikasi akan langsung terkunci rapat.'
   },
   {
     q: 'Apakah data pribadi, isi layar, atau chat saya dibaca oleh Jeda?',
@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: 'Kenapa saya tidak bisa langsung menghapus Jeda lewat Settings HP?',
-    a: 'Itulah esensi dari fitur Bodyguard (Admin Perangkat). Otak kita yang sedang kecanduan dopamin sering melakukan trik licik: saat dibatasi, tangan refleks membuka Settings HP untuk "Force Stop" atau "Hapus Aplikasi". Fitur Bodyguard akan memblokir upaya jalan pintas ini. Namun Anda tetap memegang kendali penuh: jika Anda benar-benar ingin mencopotnya, Anda cukup membuka menu Pengaturan di dalam aplikasi Jeda dan menekan tombol "Uninstall Jeda".'
+    a: 'Hal ini hanya berlaku jika Anda secara sadar mengaktifkan fitur opsional Mode Bodyguard (Admin Perangkat) di Pengaturan. Tujuannya mencegah pencopotan impulsif saat dorongan doomscrolling muncul. Anda tetap memegang kendali penuh: buka Pengaturan di dalam aplikasi Jeda lalu pilih "Prosedur Pencopotan Jeda" untuk mencabut izin secara bersih.'
   },
   {
     q: 'Apa bedanya Jeda dengan Digital Wellbeing bawaan Android?',
@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: 'Apakah teman saya di leaderboard bisa melihat apa yang saya buka di HP?',
-    a: 'Tentu tidak. Jeda menjaga privasi dengan ketat. Yang terlihat di Leaderboard hanyalah nama aplikasi yang sengaja Anda kunci, durasi/jadwal, serta komitmen fokus yang Anda tulis sendiri secara sadar. Tidak ada riwayat pencarian, isi chat, maupun aktivitas pribadi lainnya yang dibagikan.'
+    a: 'Tentu tidak. Jeda menjaga privasi dengan ketat. Profil publik dan Leaderboard hanya menampilkan jumlah kunci aktif, poin, streak, dan lencana — nama aplikasi yang dikunci, detail jadwal, riwayat pemakaian, maupun aktivitas pribadi tidak ditampilkan ke publik.'
   },
   {
     q: 'Apakah Jeda gratis? Mengapa tidak ada di Play Store?',

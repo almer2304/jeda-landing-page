@@ -6,7 +6,7 @@ const steps = [
   {
     number: '01',
     title: 'Unduh File APK',
-    desc: 'Klik tombol unduh di bawah atau di bagian atas halaman. File berukuran ~24MB dan 100% bebas dari pelacak pihak ketiga maupun iklan tersembunyi.',
+    desc: 'Klik tombol unduh di bawah atau di bagian atas halaman melalui GitHub Releases. File 100% bebas dari pelacak pihak ketiga maupun iklan tersembunyi.',
     icon: Download,
     hint: 'Bila browser Anda memberi peringatan file berbahaya, itu adalah pesan standar Android untuk file APK di luar Play Store. Pilih "Tetap Unduh" (Download Anyway).'
   },
@@ -19,29 +19,25 @@ const steps = [
   },
   {
     number: '03',
-    title: 'Aktivasi 5 Izin Proteksi Jeda',
-    desc: 'Saat pertama membuka Jeda, Anda akan dipandu mengaktifkan 5 izin agar penguncian bekerja sempurna tanpa bocor. Di setiap layar pengaturan Android, cari nama \"Jeda\":',
+    title: 'Aktivasi 3 Izin Inti (Level 1)',
+    desc: 'Saat pertama membuka Jeda, Anda cukup mengaktifkan 3 izin inti Level 1 (< 1 menit). Izin stabilitas (Level 2) dan izin lanjutan seperti Mode Bodyguard & Mode Presisi (Level 3) bersifat opsional:',
     icon: Settings,
     permissions: [
       {
-        name: '1. Akses Penggunaan (Usage Stats)',
-        purpose: 'Cari \"Jeda\" di daftar aplikasi > aktifkan sakelar agar Jeda tahu kapan aplikasi candu dibuka.'
+        name: '1. Akses Penggunaan (Usage Stats — Wajib)',
+        purpose: 'Cari "Jeda" di daftar aplikasi > aktifkan sakelar agar Jeda dapat mendeteksi aplikasi foreground & menghitung kuota secara lokal.'
       },
       {
-        name: '2. Tampil di Atas App Lain (Overlay)',
-        purpose: 'Cari \"Jeda\" di daftar aplikasi > nyalakan sakelar agar layar jeda bernapas muncul seketika.'
+        name: '2. Tampil di Atas App Lain (Overlay — Wajib)',
+        purpose: 'Cari "Jeda" di daftar aplikasi > nyalakan sakelar agar layar jeda bernapas muncul di atas aplikasi terkunci.'
       },
       {
-        name: '3. Pengecualian Baterai',
-        purpose: 'Pilih \"Izinkan\" (Tidak Dibatasi) agar proteksi fokus tidak mati sendiri di latar belakang.'
+        name: '3. Notifikasi (Wajib)',
+        purpose: 'Menjaga layanan pemantau tetap berjalan transparan dan memberi peringatan lokal jika izin dicabut.'
       },
       {
-        name: '4. Bodyguard (Admin Perangkat)',
-        purpose: 'Ketuk \"Aktifkan aplikasi admin perangkat ini\" untuk mencegah pencopotan impulsif.'
-      },
-      {
-        name: '5. Aksesibilitas (Accessibility Service)',
-        purpose: 'Masuk \"Aplikasi terinstal\" > ketuk \"Jeda\" > geser AKTIF. (Khusus Android 13/14 Samsung/Xiaomi: jika abu-abu, buka Info Aplikasi Jeda > Titik Tiga ⋮ > Izinkan setelan terbatas).'
+        name: 'Opsional (Level 2 & 3 — Di Pengaturan)',
+        purpose: 'Pengecualian Baterai (Level 2), Mode Bodyguard/Device Admin (Level 3), dan Mode Presisi/Accessibility (Level 3) dapat diaktifkan belakangan sesuai kebutuhan.'
       }
     ]
   }
