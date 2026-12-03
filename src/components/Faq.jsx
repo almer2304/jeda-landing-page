@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: 'Kenapa saya tidak bisa langsung menghapus Jeda lewat Settings HP?',
-    a: 'Hal ini hanya berlaku jika Anda secara sadar mengaktifkan fitur opsional Mode Bodyguard (Admin Perangkat) di Pengaturan. Tujuannya mencegah pencopotan impulsif saat dorongan doomscrolling muncul. Anda tetap memegang kendali penuh: buka Pengaturan di dalam aplikasi Jeda lalu pilih "Prosedur Pencopotan Jeda" untuk mencabut izin secara bersih.'
+    a: 'Jeda tidak menggunakan izin Administrator Perangkat. Selama sesi Kunci Ketat (Detox Penuh) aktif, Jeda menahan pembukaan layar Pengaturan agar refleks impulsif sempat berhenti. Setelah sesi selesai (atau di luar sesi ketat), aplikasi dapat dicopot seperti biasa.'
   },
   {
     q: 'Apa bedanya Jeda dengan Digital Wellbeing bawaan Android?',

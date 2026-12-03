@@ -20,7 +20,7 @@ const steps = [
   {
     number: '03',
     title: 'Aktivasi 3 Izin Inti (Level 1)',
-    desc: 'Saat pertama membuka Jeda, Anda cukup mengaktifkan 3 izin inti Level 1 (< 1 menit). Izin stabilitas (Level 2) dan izin lanjutan seperti Mode Bodyguard & Mode Presisi (Level 3) bersifat opsional:',
+    desc: 'Saat pertama membuka Jeda, Anda cukup mengaktifkan 3 izin inti Level 1 (< 1 menit). Izin stabilitas (Level 2) dan izin lanjutan seperti Mode Presisi (Level 3) bersifat opsional:',
     icon: Settings,
     permissions: [
       {
@@ -37,7 +37,7 @@ const steps = [
       },
       {
         name: 'Opsional (Level 2 & 3 — Di Pengaturan)',
-        purpose: 'Pengecualian Baterai (Level 2), Mode Bodyguard/Device Admin (Level 3), dan Mode Presisi/Accessibility (Level 3) dapat diaktifkan belakangan sesuai kebutuhan.'
+        purpose: 'Pengecualian Baterai (Level 2) dan Mode Presisi/Accessibility (Level 3) dapat diaktifkan belakangan sesuai kebutuhan.'
       }
     ]
   }
@@ -114,17 +114,17 @@ export default function ApkGuide() {
           })}
         </div>
 
-        {/* Notice Card regarding Bodyguard & Clean Uninstall */}
+        {/* Notice Card regarding Kunci Ketat & Transparency */}
         <div className="bg-[#FAF7F2] rounded-3xl p-6 md:p-8 border border-[#D9822B]/30 flex flex-col md:flex-row gap-5 items-start">
           <div className="w-12 h-12 rounded-2xl bg-[#D9822B]/10 border border-[#D9822B]/30 flex items-center justify-center shrink-0 text-[#D9822B]">
             <AlertTriangle className="w-6 h-6" />
           </div>
           <div className="flex-1">
             <h4 className="font-serif text-lg md:text-xl font-bold text-[#232622] mb-1.5">
-              Catatan Penting Tentang Fitur Bodyguard
+              Catatan Penting Tentang Fitur Kunci Ketat
             </h4>
             <p className="text-sm text-[#555C50] leading-relaxed mb-3">
-              Fitur <strong>Bodyguard</strong> menggunakan izin Device Administrator. Tujuannya adalah menghentikan trik otak Anda yang sering tergoda "hapus app sekarang juga" saat sedang frustrasi dibatasi. Jika Anda mencoba menonaktifkan Device Admin di pengaturan HP secara paksa, sistem Android akan langsung terlempar keluar.
+              Fitur <strong>Kunci Ketat</strong> menahan akses ke Pengaturan sistem selama sesi Detox Penuh aktif dan mengirim peringatan lokal bila izin inti dicabut. Jeda tidak meminta izin Administrator Perangkat—tujuannya adalah friksi sadar dan akuntabilitas, bukan mengunci perangkat Anda secara permanen.
             </p>
             <p className="text-xs md:text-sm text-[#87A878] font-medium bg-[#87A878]/10 p-3 rounded-xl inline-block border border-[#87A878]/20">
               💡 <strong>Ingin mencopot pemasangan?</strong> Sangat mudah: Buka Pengaturan di dalam aplikasi Jeda, pilih tombol <em>"Uninstall Jeda"</em>. Jeda akan mencabut izin secara otomatis dan bersih tanpa merusak sistem perangkat Anda.

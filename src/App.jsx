@@ -40,7 +40,7 @@ function App() {
         {/* 7. Comparison: Transparent feature matrix vs standard alternatives */}
         <ComparisonMatrix />
 
-        {/* 7. APK Installation Guide: 3 easy visual steps + Bodyguard note */}
+        {/* 7. APK Installation Guide: 3 easy visual steps + Kunci Ketat note */}
         <ApkGuide />
 
         {/* 8. FAQ: Honest answers about privacy, permissions, and battery */}

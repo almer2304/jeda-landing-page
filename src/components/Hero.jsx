@@ -25,7 +25,7 @@ export default function Hero() {
 
         {/* Grounded Subtitle */}
         <p className="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-[#5A5F56] leading-relaxed mb-10 font-normal">
-          <strong className="text-[#232622] font-semibold">Jeda</strong> bukan sekadar pemblokir biasa. Ini adalah ruang bernapas sadar sebelum refleks jempol mengambil alih harimu — dipersenjatai dengan <span className="text-[#3E5C33] font-medium">Mode Bodyguard Anti-Bypass</span> agar kamu tidak bisa curang saat dorongan kecanduan sedang tinggi.
+          <strong className="text-[#232622] font-semibold">Jeda</strong> bukan sekadar pemblokir biasa. Ini adalah ruang bernapas sadar sebelum refleks jempol mengambil alih harimu — dilengkapi <span className="text-[#3E5C33] font-medium">Mode Kunci Ketat</span> untuk menambah friksi dan akuntabilitas saat dorongan distraksi sedang tinggi.
         </p>
 
         {/* CTA Button Group */}
@@ -59,7 +59,7 @@ export default function Hero() {
           </div>
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-[#4A6B3D]" />
-            <span className="font-medium text-[#232622]">Anti-Uninstall Bodyguard</span>
+            <span className="font-medium text-[#232622]">Mode Kunci Ketat</span>
             <span className="hidden sm:inline text-gray-400">• Anti-Bypass Pengaturan</span>
           </div>
           <div className="flex items-center gap-2">

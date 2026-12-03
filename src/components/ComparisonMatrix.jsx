@@ -25,8 +25,8 @@ export default function ComparisonMatrix() {
       highlight: false,
     },
     {
-      feature: "Mode Bodyguard (Anti-Uninstall)",
-      jeda: "Ada (Device Admin + Aksesibilitas)",
+      feature: "Mode Kunci Ketat (Friksi Sesi Fokus)",
+      jeda: "Ada (Guard Sesi + Peringatan Izin)",
       screenTime: "Tidak Ada (Mudah dimatikan)",
       paidApps: "Hanya di paket premium",
       highlight: true,

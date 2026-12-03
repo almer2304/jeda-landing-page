@@ -104,10 +104,10 @@ export default function InteractiveSimulator() {
                 <div className="w-8 h-8 rounded-lg bg-[#4A6B3D]/20 flex items-center justify-center text-[#4A6B3D] font-bold text-sm">
                   3
                 </div>
-                <h3 className="font-bold text-[#232622] text-lg">Mode Bodyguard Anti-Bypass</h3>
+                <h3 className="font-bold text-[#232622] text-lg">Mode Kunci Ketat</h3>
               </div>
               <p className="text-sm text-[#5A5F56] leading-relaxed">
-                Mencoba mematikan izin dari Pengaturan Android? Mode Bodyguard langsung melemparmu keluar ke beranda dan mengirim peringatan keras.
+                Membuka Pengaturan secara impulsif saat sesi Detox Penuh aktif? Mode Kunci Ketat langsung menampilkan layar jeda dan mengingatkan komitmen fokusmu.
               </p>
               <button
                 onClick={() => setScreenState('bypass')}
@@ -297,11 +297,11 @@ export default function InteractiveSimulator() {
                         🛡️
                       </div>
                       <span className="text-[10px] font-mono font-bold tracking-wider text-red-400 uppercase bg-red-400/10 px-2 py-0.5 rounded-full">
-                        Bodyguard Alert
+                        Peringatan Kunci Ketat
                       </span>
                       <h4 className="text-base font-bold mt-3 text-white">Upaya Penonaktifan Ditolak!</h4>
                       <p className="text-xs text-white/70 mt-2 px-3 leading-relaxed">
-                        Mencoba menonaktifkan Device Admin di pengaturan HP langsung dilempar keluar ke Beranda. Jeda tidak bisa di-uninstall secara impulsif.
+                        Selama sesi Detox Penuh aktif, akses ke Pengaturan ditahan sejenak agar refleks impulsif berhenti dan kamu tetap memegang komitmen fokusmu.
                       </p>
                     </div>
 

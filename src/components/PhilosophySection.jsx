@@ -88,7 +88,7 @@ export default function PhilosophySection() {
               <li className="flex items-start gap-3">
                 <span className="text-[#4A6B3D] font-bold text-lg leading-none mt-0.5">✓</span>
                 <span>
-                  <strong>Mode Bodyguard (Device Admin):</strong> Melindungi Jeda dari penghapusan impulsif di Pengaturan HP. Jika kamu memaksa mematikannya, kamu langsung dilempar keluar!
+                  <strong>Mode Kunci Ketat (Friksi Sesi):</strong> Menahan akses Pengaturan saat sesi Detox Penuh aktif dan memberi pengingat lokal jika izin inti dimatikan, tanpa menggunakan izin Administrator Perangkat.
                 </span>
               </li>
             </ul>

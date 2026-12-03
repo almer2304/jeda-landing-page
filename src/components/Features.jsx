@@ -18,8 +18,8 @@ export default function Features() {
     {
       icon: <Shield className="w-6 h-6 text-[#4A6B3D]" />,
       badge: "SISTEM ANTI-BYPASS",
-      title: "Bodyguard & Guard Overlay",
-      description: "Proteksi tangguh Device Admin agar aplikasi tidak bisa di-uninstall secara impulsif. Jika izin overlay dimatikan, Jeda secara proaktif mengingatkan hingga integritas fokusmu kembali pulih.",
+      title: "Kunci Ketat & Guard Overlay",
+      description: "Friksi sadar selama sesi Detox Penuh agar refleks impulsif ke Pengaturan sempat berhenti. Jika izin inti dimatikan, Jeda segera memberi peringatan lokal untuk menjaga komitmen fokusmu.",
     },
     {
       icon: <Users className="w-6 h-6 text-[#4A6B3D]" />,
