@@ -23,5 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-# Release binaries are distributed via GitHub Releases, never committed to git
+# Ignore stray APKs except the served landing-page release binary
 *.apk
+!public/jeda.apk
