@@ -97,28 +97,23 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5 text-sm text-[#B0B7AB]">
               <li>
-                <a href="#simulator" className="hover:text-white transition-colors">
-                  Simulator Interaktif
-                </a>
-              </li>
-              <li>
-                <a href="#kalkulator" className="hover:text-white transition-colors">
-                  Kalkulator Waktu
-                </a>
-              </li>
-              <li>
-                <a href="#filosofi" className="hover:text-white transition-colors">
-                  Filosofi Gesekan Sadar
+                <a href="#tipe-kunci" className="hover:text-white transition-colors">
+                  3 Tipe Penguncian
                 </a>
               </li>
               <li>
                 <a href="#fitur" className="hover:text-white transition-colors">
-                  6 Fitur Unggulan
+                  Fitur Utama
                 </a>
               </li>
               <li>
-                <a href="#perbandingan" className="hover:text-white transition-colors">
-                  Tabel Perbandingan
+                <a href="#panduan" className="hover:text-white transition-colors">
+                  Panduan Instalasi APK
+                </a>
+              </li>
+              <li>
+                <a href="#faq" className="hover:text-white transition-colors">
+                  Tanya Jawab (FAQ)
                 </a>
               </li>
             </ul>

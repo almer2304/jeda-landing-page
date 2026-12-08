@@ -42,10 +42,10 @@ export default function Hero() {
           </a>
 
           <a
-            href="#simulator"
+            href="#panduan"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white hover:bg-[#F5F0E8] border border-[#232622]/12 text-[#232622] text-sm font-semibold transition-all hover:-translate-y-0.5 active:translate-y-0 shadow-xs"
           >
-            <span>Coba Simulasi Layar Jeda</span>
+            <span>Lihat Cara Pasang</span>
             <ArrowDown className="w-4 h-4 text-[#5A5F56]" />
           </a>
         </div>

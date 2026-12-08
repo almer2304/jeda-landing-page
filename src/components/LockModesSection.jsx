@@ -224,10 +224,10 @@ export default function LockModesSection() {
 
               <div className="pt-2">
                 <a
-                  href="#simulator"
+                  href="#panduan"
                   className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#4A6B3D] hover:bg-[#3B5631] text-white text-xs font-semibold tracking-wide transition-all shadow-xs"
                 >
-                  <span>Coba di Simulator Virtual</span>
+                  <span>Cara Pasang & Mulai Pakai</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </a>
               </div>
