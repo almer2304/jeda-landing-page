@@ -4,9 +4,9 @@ export const JEDA_CONFIG = {
   tagline: "Rebut Kembali Waktumu dari Siklus Doomscrolling",
   version: "v1.0.0",
   releaseDate: "Desember 2026",
-  apkSize: "53.4 MB",
-  apkSha256: "8a87a3e4d9be3bac6836d534734d93c176d171f67d6eee2a2c73e796cd2381f3",
-  buildCommit: "891d685",
+  apkSize: "59.8 MB",
+  apkSha256: "8706101abee13c86da4b07edc18428ee4f7364acdf873fdeaa6bc473dca401fc",
+  buildCommit: "93d2ef0",
   minAndroid: "Android 8.0 (Oreo) atau lebih baru",
   
   // URL Download APK langsung dari landing page (universal release)

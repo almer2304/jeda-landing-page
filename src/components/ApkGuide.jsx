@@ -6,7 +6,7 @@ const steps = [
   {
     number: '01',
     title: 'Unduh File APK',
-    desc: 'Klik tombol unduh di bawah atau di bagian atas halaman melalui GitHub Releases. File 100% bebas dari pelacak pihak ketiga maupun iklan tersembunyi.',
+    desc: 'Klik tombol unduh di bawah atau di bagian atas halaman ini untuk mengunduh file APK langsung. File 100% bebas dari pelacak pihak ketiga maupun iklan tersembunyi.',
     icon: Download,
     hint: 'Bila browser Anda memberi peringatan file berbahaya, itu adalah pesan standar Android untuk file APK di luar Play Store. Pilih "Tetap Unduh" (Download Anyway).'
   },
