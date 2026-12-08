@@ -1,63 +1,69 @@
 import React from 'react';
-import { Wind, Lock, Hourglass, Shield, Users, BarChart3, BellRing, Sparkles, CheckCircle2 } from 'lucide-react';
+import { Wind, Clock, Shield, Users, BarChart3, Lock, CheckCircle2 } from 'lucide-react';
 
 export default function Features() {
   const features = [
     {
       icon: <Wind className="w-6 h-6 text-[#4A6B3D]" />,
-      badge: "KESADARAN DIRI",
-      title: "Mindful Pause & Pernapasan",
-      description: "Jeda 5–10 detik dengan animasi pernapasan yang menenangkan sebelum aplikasi pemicu distraksi terbuka. Memberikan waktu bagi otak rasionalmu untuk berpikir sebelum refleks doomscrolling mengambil alih.",
+      badge: 'MINDFUL FRICTION',
+      title: 'Jeda Bernapas & Tangga Izin',
+      description:
+        'Sebelum membuka aplikasi yang dibatasi, Jeda memberi jeda napas bertingkat (10/30/60 detik) dan kolom niat tertulis lokal (maks 3 izin 10 menit/hari di Mode Mandiri) untuk memutus refleks impulsif.',
     },
     {
-      icon: <Lock className="w-6 h-6 text-[#4A6B3D]" />,
-      badge: "3 METODE KONTROL",
-      title: "Detox Penuh, Jadwal, & Kuota",
-      description: "Tiga opsi fleksibel: Kunci Instan 1–24 jam untuk Deep Work, Jadwal Harian otomatis (jam kerja/tidur), dan Kuota Harian dengan 2 tiket darurat mingguan berpendingin 90 detik.",
-    },
-    {
-      icon: <Shield className="w-6 h-6 text-[#4A6B3D]" />,
-      badge: "SISTEM ANTI-BYPASS",
-      title: "Kunci Ketat & Guard Overlay",
-      description: "Friksi sadar selama sesi Detox Penuh agar refleks impulsif ke Pengaturan sempat berhenti. Jika izin inti dimatikan, Jeda segera memberi peringatan lokal untuk menjaga komitmen fokusmu.",
+      icon: <Clock className="w-6 h-6 text-[#4A6B3D]" />,
+      badge: 'ATURAN ASIMETRIS',
+      title: 'ClockGuard Anti-Ubah Jam',
+      description:
+        'Memperketat aturan langsung berlaku, sedangkan melonggarkan atau menghapus butuh masa tunggu (24/72 jam di Mandiri). Seluruh durasi memakai jam monotonik yang kebal manipulasi tanggal/jam HP.',
     },
     {
       icon: <Users className="w-6 h-6 text-[#4A6B3D]" />,
-      badge: "KOMUNITAS & TRANSPARANSI",
-      title: "Leaderboard & Transparansi Kunci",
-      description: "Lihat aplikasi apa saja yang sedang dikunci oleh sesama pengguna di Leaderboard. Untuk teman saling terhubung, kamu bisa membaca motivasi fokus dan detail pembatasan mereka untuk saling menguatkan.",
+      badge: 'MODE KOMITMEN',
+      title: 'Orang Terpercaya (Akuntabilitas)',
+      description:
+        'Tunjuk satu teman saling follow (orang tua, wali, kakak, sahabat, atau guru BK) untuk menyetujui izin akses sementara maupun pelonggaran aturan. Dirancang untuk akuntabilitas sosial, bukan verifikasi identitas fisik.',
     },
     {
-      icon: <BellRing className="w-6 h-6 text-[#4A6B3D]" />,
-      badge: "NOTIFIKASI SOSIAL",
-      title: "Notifikasi Interaktif ala WhatsApp",
-      description: "Notifikasi mengambang yang ramah saat ada teman baru yang mem-follow, ajakan tantangan fokus bersama, hingga persetujuan tantangan secara instan tanpa perlu bolak-balik memeriksa aplikasi.",
+      icon: <Shield className="w-6 h-6 text-[#4A6B3D]" />,
+      badge: 'TANPA DEVICE ADMIN',
+      title: 'Kunci Ketat & Panel Ketahanan',
+      description:
+        'Menahan refleks membuka Pengaturan selama sesi Detoks Penuh dan memberi peringatan lokal jika izin dicabut—tanpa meminta izin Administrator Perangkat maupun VPN pihak ketiga.',
+    },
+    {
+      icon: <Lock className="w-6 h-6 text-[#4A6B3D]" />,
+      badge: 'OFFLINE-FIRST',
+      title: 'Privasi Default & Streak Lokal',
+      description:
+        'Semua aturan kunci, riwayat niat, dan streak hari bersih berjalan 100% lokal di perangkat. Profil publik & leaderboard hanya menampilkan angka agregat—tidak pernah mengekspos nama aplikasi yang kamu kunci.',
     },
     {
       icon: <BarChart3 className="w-6 h-6 text-[#4A6B3D]" />,
-      badge: "STATISTIK & EDUKASI",
-      title: "Analitik Waktu & 50 Aktivitas Positif",
-      description: "Bandingkan rata-rata screen time sebelum vs sesudah memakai Jeda pada tiap aplikasi terkunci. Tersedia pula 50 ide aktivitas pengganti yang memperkaya hidup saat aplikasi hiburan sedang dikunci.",
+      badge: 'KOMUNITAS & EDUKASI',
+      title: 'Tantangan Fokus & Latihan Napas',
+      description:
+        'Ikuti tantangan fokus bersama teman, kumpulkan lencana kebiasaan, bandingkan waktu layar per aplikasi secara lokal, dan akses latihan pernapasan Box Breathing kapan saja.',
     },
   ];
 
   return (
-    <section id="fitur" className="py-20 md:py-28 bg-[#F5F0E8]/50 border-t border-[#232622]/8">
+    <section id="fitur" className="py-20 md:py-24 bg-[#F5F0E8]/50 border-t border-[#232622]/8">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-14">
           <span className="text-xs font-mono uppercase tracking-widest text-[#4A6B3D] font-bold">
-            [ FITUR UNGGULAN ]
+            [ FITUR UTAMA ]
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal tracking-tight text-[#232622] mt-2 mb-4 font-serif-editorial">
-            Dirancang Teliti untuk Menjaga Perhatianmu
+            Fokus yang Terjaga Tanpa Merasa Dipenjara
           </h2>
           <p className="text-base text-[#5A5F56]">
-            Setiap fitur di dalam Jeda dibangun bukan untuk membatasi hidupmu, melainkan untuk melindungimu dari jeratan algoritma digital.
+            Enam fondasi utama Jeda untuk membangun kebiasaan digital yang sehat, privat, dan berkelanjutan.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {features.map((feat, index) => (
+          {features.map((feat) => (
             <div
               key={feat.title}
               className="bg-white p-7 rounded-3xl border border-[#232622]/8 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between"
@@ -81,9 +87,9 @@ export default function Features() {
                 </p>
               </div>
 
-              <div className="pt-6 mt-6 border-t border-[#232622]/5 flex items-center gap-1.5 text-xs text-[#4A6B3D] font-semibold">
+              <div className="pt-5 mt-5 border-t border-[#232622]/5 flex items-center gap-1.5 text-xs text-[#4A6B3D] font-semibold">
                 <CheckCircle2 className="w-3.5 h-3.5" />
-                <span>Terintegrasi di v1.0.0</span>
+                <span>Tersedia di Jeda</span>
               </div>
             </div>
           ))}

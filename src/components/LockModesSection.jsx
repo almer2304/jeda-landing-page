@@ -25,7 +25,7 @@ export default function LockModesSection() {
       accentColor: 'from-[#4A6B3D]/10 to-[#87A878]/5',
       borderColor: 'border-[#4A6B3D]/30',
       badgeBg: 'bg-[#4A6B3D]/15 text-[#3E5C33]',
-      tagline: 'Cocok saat kamu butuh 1-24 jam bebas distraksi tanpa celah negosiasi.',
+      tagline: 'Cocok saat kamu butuh 1–24 jam fokus mendalam dengan friksi sadar.',
       fungsi: [
         {
           heading: 'Fungsi Utama',
@@ -42,7 +42,7 @@ export default function LockModesSection() {
       ],
       previewStats: {
         duration: '1 – 24 Jam',
-        flexibility: 'Ketat & Tanpa Celah',
+        flexibility: 'Kunci Ketat + Izin Darurat',
         recommendation: 'Belajar, Kerja, Istirahat'
       }
     },
@@ -102,7 +102,7 @@ export default function LockModesSection() {
       ],
       previewStats: {
         duration: '15 – 120 Menit/hari',
-        flexibility: 'Ada 2 Tiket Darurat Mingguan',
+        flexibility: 'Izin Sementara 10 Menit (Terbatas)',
         recommendation: 'Hiburan Santai & Self-Control'
       }
     }

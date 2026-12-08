@@ -15,12 +15,8 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: 'Simulator', href: '#simulator' },
-    { name: 'Kalkulator', href: '#kalkulator' },
-    { name: 'Filosofi', href: '#filosofi' },
     { name: 'Tipe Kunci', href: '#tipe-kunci' },
     { name: 'Fitur', href: '#fitur' },
-    { name: 'Komparasi', href: '#komparasi' },
     { name: 'Panduan APK', href: '#panduan' },
     { name: 'FAQ', href: '#faq' },
   ];

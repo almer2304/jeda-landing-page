@@ -3,45 +3,29 @@ import { ChevronDown, HelpCircle } from 'lucide-react';
 
 const faqs = [
   {
-    q: 'Mengapa izin Aksesibilitas Jeda berwarna abu-abu / tidak bisa diklik di Android 13/14 (Samsung, Xiaomi, dll)?',
-    a: 'Pada Android 13 dan 14 (khususnya Samsung One UI 6, Xiaomi HyperOS/MIUI, Oppo ColorOS), sistem menyalakan proteksi \"Setelan yang Dibatasi\" (Restricted Settings) untuk file APK yang diunduh di luar Play Store. Cara mengaktifkannya sangat mudah dalam 3 langkah:\n1. Buka Pengaturan HP > Aplikasi > cari dan ketuk \"Jeda\" (atau tahan ikon Jeda di layar depan lalu ketuk ikon info \"i\").\n2. Di pojok kanan atas, ketuk ikon Titik Tiga (⋮).\n3. Pilih \"Izinkan setelan terbatas\" (Allow restricted settings), lalu konfirmasi dengan PIN/sidik jari Anda. Setelah itu, buka kembali Jeda dan izin Aksesibilitas sudah bisa dinyalakan secara normal!'
+    q: 'Apakah data pribadi, isi layar, atau daftar aplikasi saya dikirim ke server?',
+    a: 'Tidak. Seluruh aturan penguncian, kuota harian, riwayat niat tertulis, dan streak lokal berjalan 100% di perangkat (offline-first). Bahkan jika Mode Presisi (Accessibility) diaktifkan, Jeda menyetel canRetrieveWindowContent="false" sehingga tidak pernah membaca teks, chat, maupun password. Profil publik & leaderboard hanya menampilkan angka agregat—tidak pernah mengekspos nama aplikasi yang dikunci.',
   },
   {
-    q: 'Bagaimana langkah terperinci mengunci aplikasi di Jeda untuk pengguna baru?',
-    a: 'Setelah 3 izin inti Level 1 (Akses Penggunaan, Overlay, Notifikasi) aktif, mengunci aplikasi sangat mudah:\n1. Di Beranda Jeda, ketuk tombol "+ Tambah Kunci" atau "Tambah Kuota".\n2. Pilih aplikasi candu yang ingin Anda batasi (misal: Instagram, TikTok, YouTube, atau game).\n3. Tentukan mode yang Anda inginkan:\n   • Kunci Langsung (1–24 Jam): Untuk detoks instan dan fokus belajar/bekerja.\n   • Kunci Terjadwal: Mengunci otomatis pada jam kerja atau jam tidur malam secara berulang.\n   • Batas Kuota Harian: Menetapkan batas menit per hari (misal 30 menit). Begitu kuota habis, aplikasi akan langsung terkunci rapat.'
-  },
-  {
-    q: 'Apakah data pribadi, isi layar, atau chat saya dibaca oleh Jeda?',
-    a: 'Sama sekali tidak. Jeda hanya membaca satu hal melalui Accessibility Service: nama paket aplikasi yang sedang berada di layar depan (foreground package name, contoh: com.instagram.android). Jeda tidak pernah membaca isi teks, password, pesan chat, maupun foto Anda. Seluruh pemrosesan berjalan 100% lokal di perangkat Anda (on-device) tanpa mengirimkan data apa pun ke server.'
-  },
-  {
-    q: 'Kenapa saya tidak bisa langsung menghapus Jeda lewat Settings HP?',
-    a: 'Jeda tidak menggunakan izin Administrator Perangkat. Selama sesi Kunci Ketat (Detox Penuh) aktif, Jeda menahan pembukaan layar Pengaturan agar refleks impulsif sempat berhenti. Setelah sesi selesai (atau di luar sesi ketat), aplikasi dapat dicopot seperti biasa.'
+    q: 'Bagaimana cara kerja fitur Orang Terpercaya (Mode Komitmen) dan apa batasannya?',
+    a: 'Kamu bisa menunjuk 1 pengguna Jeda yang saling follow sebagai Orang Terpercaya. Saat Mode Komitmen aktif, permintaan akses sementara 10 menit maupun pelonggaran aturan memerlukan persetujuan mereka (notifikasi push bersifat netral tanpa menampilkan alasan di layar kunci). Orang terpercaya hanya melihat nama pemohon, nama aplikasi pada permintaan tersebut, durasi/ringkasan perubahan, dan alasan—bukan riwayat pemakaian atau aturan lengkap. Fitur ini bertujuan menambah friksi dan akuntabilitas sosial, bukan keamanan mutlak; Jeda tidak memverifikasi identitas fisik akun.',
   },
   {
     q: 'Apa bedanya Jeda dengan Digital Wellbeing bawaan Android?',
-    a: 'Digital Wellbeing bawaan dirancang dengan celah psikologis: tombol "Abaikan 15 Menit" hanya butuh 1 kali sentuhan tanpa usaha mental. Akibatnya, 90% orang selalu menekan tombol abaikan. Jeda tidak memutus secara brutal, melainkan menghadirkan "Jeda Bernapas Sadar" dan sistem "Emergency Pass" dengan pendinginan 90 detik. Anda harus menunggu dengan sadar sebelum aplikasi dibuka, memutus siklus refleks otomatis.'
+    a: 'Digital Wellbeing bawaan mudah diabaikan dalam 1 ketukan. Jeda menambahkan jeda napas sadar (10/30/60 detik), niat tertulis lokal, aturan asimetris (melonggarkan butuh masa tunggu 24/72 jam di Mode Mandiri atau persetujuan Orang Terpercaya di Mode Komitmen), serta ClockGuard monotonik agar kunci tidak bisa diakali dengan mengubah jam HP.',
   },
   {
-    q: 'Bagaimana cara menghapus (uninstall) Jeda secara bersih?',
-    a: 'Sangat mudah: buka aplikasi Jeda > masuk ke tab Pengaturan (Settings) > gulir ke bagian paling bawah dan pilih tombol "Uninstall Jeda". Aplikasi akan secara otomatis mencabut hak akses Administrator Perangkat dan memicu dialog pencopotan standar Android secara bersih.'
+    q: 'Mengapa izin Aksesibilitas (Mode Presisi) berwarna abu-abu di Android 13/14?',
+    a: 'Mode Presisi bersifat opsional (Level 3) dan tidak wajib di awal. Jika ingin mengaktifkannya pada Android 13/14 (Samsung, Xiaomi, Oppo, dll.): buka Pengaturan HP > Aplikasi > Jeda > ketuk ikon titik tiga (⋮) di pojok kanan atas > pilih "Izinkan setelan terbatas" (Allow restricted settings), lalu aktifkan kembali di menu Aksesibilitas.',
   },
   {
-    q: 'Apakah Jeda memakan baterai yang banyak di latar belakang?',
-    a: 'Tidak. Berbeda dengan aplikasi pemblokir murahan yang melakukan polling terus-menerus setiap milidetik, Jeda menggunakan mekanisme sistem Android berbasis event (TYPE_WINDOW_STATE_CHANGED). Artinya, kode Jeda hanya terbangun selama beberapa milidetik ketika Anda berpindah jendela aplikasi, kemudian tidur kembali.'
+    q: 'Apakah Jeda boros baterai di latar belakang?',
+    a: 'Tidak. Pemantauan latar belakang berhenti otomatis saat layar mati, menghindari penulisan disk per detik, dan hanya aktif ketika ada aturan yang berjalan. Pada uji perangkat fisik (itel S23 Android 12 selama >2 jam), konsumsi CPU tercatat sekitar 1,49 mAh (~0,03% baterai 5000 mAh) dengan 0 partial wakelock.',
   },
   {
-    q: 'Apa perbedaan antara Detox Penuh, Jadwal Harian, dan Kuota Harian?',
-    a: 'Detox Penuh adalah penguncian langsung 1–24 jam tanpa kompromi untuk sesi Deep Work atau belajar intensif. Jadwal Harian mengunci otomatis di jam-jam tertentu (misal jam kerja atau jam tidur) tanpa perlu diatur ulang setiap hari. Sedangkan Kuota Harian memberi Anda jatah menit per hari (misal 30 menit) yang bebas digunakan kapan saja, namun jika habis akan terkunci rapat dengan opsi 2 tiket darurat mingguan.'
+    q: 'Apakah ada cara aman untuk mencoba Jeda pertama kali tanpa takut terkunci lama?',
+    a: 'Ya, sebagai opsi tambahan tersedia Mode Demo di tab Pengaturan (hanya bisa dinyalakan saat tidak ada kunci nyata yang aktif). Di Mode Demo, jeda napas dan waktu tunggu dipersingkat serta kunci demo dapat dihapus kapan saja—cocok untuk mengenal alur Jeda pertama kali tanpa mempengaruhi kunci nyata.',
   },
-  {
-    q: 'Apakah teman saya di leaderboard bisa melihat apa yang saya buka di HP?',
-    a: 'Tentu tidak. Jeda menjaga privasi dengan ketat. Profil publik dan Leaderboard hanya menampilkan jumlah kunci aktif, poin, streak, dan lencana — nama aplikasi yang dikunci, detail jadwal, riwayat pemakaian, maupun aktivitas pribadi tidak ditampilkan ke publik.'
-  },
-  {
-    q: 'Apakah Jeda gratis? Mengapa tidak ada di Play Store?',
-    a: 'Jeda 100% gratis dan bebas iklan selamanya. Alasan didistribusikan via APK mandiri adalah karena kebijakan Google Play Store sangat membatasi penggunaan Accessibility Service untuk aplikasi produktivitas independen, serta untuk memberi Anda kebebasan penuh tanpa ketergantungan pada Google Play Services.'
-  }
 ];
 
 export default function Faq() {
@@ -52,24 +36,21 @@ export default function Faq() {
   };
 
   return (
-    <section id="faq" className="py-24 bg-[#FAF7F2] border-t border-[#E6DEC9]/70 relative">
+    <section id="faq" className="py-20 md:py-24 bg-[#FAF7F2] border-t border-[#E6DEC9]/70 relative">
       <div className="max-w-4xl mx-auto px-6">
-        
-        {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-14">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#87A878]/15 text-[#4A6B3D] text-xs font-semibold tracking-wide uppercase mb-4">
             <HelpCircle className="w-3.5 h-3.5" />
             Tanya Jawab (FAQ)
           </div>
           <h2 className="font-serif text-3xl md:text-5xl text-[#232622] tracking-tight leading-[1.15] mb-4">
-            Semua hal yang perlu Anda ketahui tentang Jeda.
+            Pertanyaan yang Sering Diajukan
           </h2>
           <p className="text-base md:text-lg text-[#555C50] font-sans font-light">
-            Transparansi penuh tentang izin sistem, privasi data, dan cara kerja pertahanan anti-impulsif kami.
+            Penjelasan ringkas dan jujur tentang privasi, izin sistem, Orang Terpercaya, dan cara kerja Jeda.
           </p>
         </div>
 
-        {/* Accordion list */}
         <div className="space-y-4">
           {faqs.map((faq, idx) => {
             const isOpen = openIndex === idx;
@@ -77,8 +58,8 @@ export default function Faq() {
               <div
                 key={idx}
                 className={`rounded-2xl border transition-all duration-200 overflow-hidden ${
-                  isOpen 
-                    ? 'bg-[#F5F0E8] border-[#87A878]/50 shadow-xs' 
+                  isOpen
+                    ? 'bg-[#F5F0E8] border-[#87A878]/50 shadow-xs'
                     : 'bg-[#FAF7F2] border-[#E6DEC9] hover:border-[#87A878]/30'
                 }`}
               >
@@ -108,23 +89,6 @@ export default function Faq() {
             );
           })}
         </div>
-
-        {/* Still have questions */}
-        <div className="mt-14 p-6 rounded-3xl bg-[#F5F0E8] border border-[#E6DEC9] text-center">
-          <p className="text-sm text-[#555C50]">
-            Punya pertanyaan atau masukan fitur yang belum terjawab?{' '}
-            <a 
-              href="https://github.com" 
-              target="_blank" 
-              rel="noreferrer"
-              className="text-[#4A6B3D] font-semibold underline underline-offset-4 hover:text-[#3d5932]"
-            >
-              Kunjungi repositori GitHub Jeda
-            </a>{' '}
-            atau sampaikan langsung ke tim pengembang kami.
-          </p>
-        </div>
-
       </div>
     </section>
   );

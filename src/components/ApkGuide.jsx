@@ -124,10 +124,10 @@ export default function ApkGuide() {
               Catatan Penting Tentang Fitur Kunci Ketat
             </h4>
             <p className="text-sm text-[#555C50] leading-relaxed mb-3">
-              Fitur <strong>Kunci Ketat</strong> menahan akses ke Pengaturan sistem selama sesi Detox Penuh aktif dan mengirim peringatan lokal bila izin inti dicabut. Jeda tidak meminta izin Administrator Perangkat—tujuannya adalah friksi sadar dan akuntabilitas, bukan mengunci perangkat Anda secara permanen.
+              Fitur <strong>Kunci Ketat</strong> menahan akses ke Pengaturan sistem selama sesi Detoks Penuh aktif dan mengirim peringatan lokal bila izin inti dicabut. Jeda tidak meminta izin Administrator Perangkat—tujuannya adalah friksi sadar dan akuntabilitas, bukan mengunci perangkat Anda secara permanen.
             </p>
-            <p className="text-xs md:text-sm text-[#87A878] font-medium bg-[#87A878]/10 p-3 rounded-xl inline-block border border-[#87A878]/20">
-              💡 <strong>Ingin mencopot pemasangan?</strong> Sangat mudah: Buka Pengaturan di dalam aplikasi Jeda, pilih tombol <em>"Uninstall Jeda"</em>. Jeda akan mencabut izin secara otomatis dan bersih tanpa merusak sistem perangkat Anda.
+            <p className="text-xs md:text-sm text-[#555C50] bg-[#F5F0E8] p-3 rounded-xl border border-[#E6DEC9]">
+              <strong>Catatan tambahan (Mode Demo):</strong> Jika ingin mencoba alur penggunaan pertama Jeda dengan cepat tanpa khawatir terkunci lama, tersedia sakelar opsional <em>Mode Demo</em> di menu <strong>Pengaturan</strong> (hanya bisa diaktifkan saat tidak ada kunci nyata yang aktif, dengan durasi singkat dan bebas dibatalkan).
             </p>
           </div>
         </div>

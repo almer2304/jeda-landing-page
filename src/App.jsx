@@ -1,12 +1,8 @@
 import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import InteractiveSimulator from './components/InteractiveSimulator';
-import TimeCalculator from './components/TimeCalculator';
-import PhilosophySection from './components/PhilosophySection';
 import LockModesSection from './components/LockModesSection';
 import Features from './components/Features';
-import ComparisonMatrix from './components/ComparisonMatrix';
 import ApkGuide from './components/ApkGuide';
 import Faq from './components/Faq';
 import Footer from './components/Footer';
@@ -17,37 +13,24 @@ function App() {
       {/* Top sticky navigation bar */}
       <Navbar />
 
-      {/* Main page content */}
+      {/* Main page content — ringkas, fokus pada inti Jeda */}
       <main>
-        {/* 1. Hero: Editorial headline, human tone, primary download */}
+        {/* 1. Hero: Nilai utama & unduh APK */}
         <Hero />
 
-        {/* 2. Interactive Simulator: Real tactile mobile phone frame where users can test Jeda */}
-        <InteractiveSimulator />
-
-        {/* 3. Time Calculator: Visualizing lost hours & days to doomscrolling */}
-        <TimeCalculator />
-
-        {/* 4. Philosophy: Why Default Screen Time Fails & Intentional Friction */}
-        <PhilosophySection />
-
-        {/* 5. 3 Tipe Penguncian: Detox Penuh, Jadwal Harian, & Kuota Harian */}
+        {/* 2. 3 Tipe Penguncian: Detoks Penuh, Jadwal Harian, & Kuota Harian */}
         <LockModesSection />
 
-        {/* 6. Features: Deep dive into the 6 pillars */}
+        {/* 3. Fitur Utama: Mindful Pause, ClockGuard, Orang Terpercaya, Privasi Offline-First */}
         <Features />
 
-        {/* 7. Comparison: Transparent feature matrix vs standard alternatives */}
-        <ComparisonMatrix />
-
-        {/* 7. APK Installation Guide: 3 easy visual steps + Kunci Ketat note */}
+        {/* 4. Panduan Instalasi APK + catatan Kunci Ketat & info singkat Mode Demo */}
         <ApkGuide />
 
-        {/* 8. FAQ: Honest answers about privacy, permissions, and battery */}
+        {/* 5. FAQ Ringkas: Privasi, izin, Orang Terpercaya, baterai, & Mode Demo */}
         <Faq />
       </main>
 
-      {/* Footer: Viktor Frankl quote, secondary download, clean links */}
       <Footer />
     </div>
   );
